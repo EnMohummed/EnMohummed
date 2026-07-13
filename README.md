@@ -2,7 +2,7 @@
 <!--      Animated Header          -->
 <!-- ============================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=Mohammed%20Lotfallah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=Mohammed%20Lutfallah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=800&lines=Computer+Science+Student;Backend+Developer;FastAPI+%7C+Laravel+%7C+React;Flutter+Developer;AI+%26+Neural+Networks+Enthusiast;Always+Learning+New+Technologies"/>
