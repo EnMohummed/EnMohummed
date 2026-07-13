@@ -2,7 +2,7 @@
 <!--      Animated Header          -->
 <!-- ============================== -->
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=Mohammed%20Lutfallah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:203A43,100:2C5364&height=250&section=header&text=Mohammed%20LutfAllah&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 
 <p align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=26&duration=3500&pause=1000&center=true&vCenter=true&width=800&lines=Computer+Science+Student;Backend+Developer;FastAPI+%7C+Laravel+%7C+React;Flutter+Developer;AI+%26+Neural+Networks+Enthusiast;Always+Learning+New+Technologies"/>
@@ -12,7 +12,7 @@
 
 # 👋 About Me
 
-I'm **Mohammed Lutfallah**, a Computer Science student passionate about building scalable software solutions.
+I'm **Mohammed LutfAllah**, a Computer Science student passionate about building scalable software solutions.
 
 I enjoy working across Backend Development, Web Development, Mobile Development, Databases, and Artificial Intelligence while continuously learning modern technologies.
 
@@ -133,7 +133,7 @@ I enjoy working across Backend Development, Web Development, Mobile Development,
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="https://www.linkedin.com/in/YOUR_LINKEDIN">
+<a href="https://www.linkedin.com/in/mohammed-lutfallah-almonsi">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
